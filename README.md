@@ -1,4 +1,4 @@
-# Perigee — NASA/JPL Asteroid Explorer
+# Perigee Asteroid Tracker
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-8A7018?style=flat-square) ![Three.js](https://img.shields.io/badge/Three.js-31464D?style=flat-square) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-A85C24?style=flat-square)
 
